@@ -8,7 +8,7 @@ export const links = {
 
 export const person = {
   name: 'Max Voelker',
-  role: 'Engineering leader in fraud, risk, and security',
+  role: 'Engineering leader in trust and safety, fraud, and machine learning',
 };
 
 export const intro = [
@@ -22,7 +22,7 @@ export const results = [
     figure: '$20.8M',
     text: 'in fraud losses prevented across AWS generative AI services',
   },
-  { figure: '4 to 8', text: 'growth in my AWS team, with 3 promotions' },
+  { figure: '300+', text: 'AWS services covered by my fraud prevention team' },
   { figure: '10+', text: 'production systems delivered at Fidelity' },
 ];
 
@@ -66,7 +66,7 @@ export const approach = [
   },
   {
     title: 'People',
-    text: 'I built Fidelity’s first risk data science team and doubled my team at AWS. I develop people into managers and senior technical leaders, based on their own goals.',
+    text: 'I built Fidelity’s first risk data science team and doubled my team at AWS. I coach people toward management or senior technical roles, based on their own goals.',
   },
 ];
 
@@ -82,7 +82,8 @@ export const career = [
     years: '2023 to 2026',
     place: 'Amazon Web Services',
     title: 'Data Science Manager, Fraud Prevention',
-    scope: 'Led a distributed team of 8 covering 300+ AWS services.',
+    scope:
+      'Led a distributed team covering 300+ AWS services. Grew it from 4 to 8 people, with 3 promotions.',
   },
   {
     years: '2021 to 2023',
@@ -130,9 +131,9 @@ export const sections = [
 
 // Used in search results, link previews, and structured data.
 export const seo = {
-  title: 'Max Voelker | Engineering Leader in Fraud, Risk, and Security',
+  title: 'Max Voelker | Engineering Leader in Trust and Safety, Fraud, and ML',
   description:
-    'Max Voelker is an engineering leader in fraud, risk, and security, based in the New York area. Machine learning and data science at Datadog, AWS, and Fidelity.',
+    'Engineering leader in trust and safety, fraud, and security, based in the New York area. Machine learning and data science at Datadog, AWS, and Fidelity.',
   jobTitle: 'Security Engineering Manager, Platform Trust & Safety',
   employer: 'Datadog',
   schools: [

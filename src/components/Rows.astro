@@ -12,7 +12,12 @@ const List = ordered ? 'ol' : 'ul';
         {item.role && <p class="role">{item.role}</p>}
         <p>
           {item.text}
-          {item.link && <a href={item.link.href}>{item.link.label}</a>}
+          {item.link && (
+            <Fragment>
+              {' '}
+              <a href={item.link.href}>{item.link.label}</a>
+            </Fragment>
+          )}
         </p>
       </div>
     </li>
