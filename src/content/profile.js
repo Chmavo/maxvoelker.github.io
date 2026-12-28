@@ -79,7 +79,7 @@ export const career = [
     place: 'Datadog',
     title: 'Security Engineering Manager, Platform Trust & Safety',
     scope:
-      'Lead the engineering team responsible for fraud, account compromise, and platform abuse.',
+      'Lead engineering teams, including leads with their own direct reports, responsible for fraud, account compromise, and platform abuse.',
   },
   {
     years: '2023 to 2026',
