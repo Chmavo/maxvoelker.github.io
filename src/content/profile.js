@@ -13,7 +13,7 @@ export const person = {
 
 export const intro = [
   'I lead engineering and machine learning teams that protect companies and their customers from fraud, abuse, and financial crime.',
-  'I have led teams for more than eight years at Datadog, AWS, and Fidelity, from financial crimes in a regulated business to fraud on generative AI services. I have also built these systems myself and hold a patent in anomaly detection. Based in the New York area.',
+  'I have led teams for seven years at Datadog, AWS, and Fidelity, from financial crimes in a regulated business to fraud on generative AI services. I have also built these systems myself and hold a patent in anomaly detection. Based in the New York area.',
 ];
 
 export const results = [
