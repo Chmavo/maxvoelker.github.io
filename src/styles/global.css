@@ -167,21 +167,26 @@ a:hover {
 
 /* Theme button: shows the icon for the theme it switches to */
 .theme-toggle {
+  position: absolute;
+  top: 3.875rem;
+  right: 0;
   display: grid;
   place-items: center;
   width: 2.75rem;
   height: 2.75rem;
-  margin-left: -0.5rem;
   padding: 0;
-  border: 0;
+  border: 1px solid var(--line);
   border-radius: 50%;
   background: transparent;
   color: var(--ink);
   cursor: pointer;
-  transition: background 150ms;
+  transition:
+    background 150ms,
+    border-color 150ms;
 }
 
 .theme-toggle:hover {
+  border-color: var(--text);
   background: var(--hover);
 }
 
@@ -436,15 +441,12 @@ a:hover {
     padding: 2rem 0 0;
   }
 
-  .sidebar nav {
-    display: none;
+  .theme-toggle {
+    top: 2.875rem;
   }
 
-  .theme-toggle {
-    position: absolute;
-    top: 2rem;
-    right: -0.75rem;
-    margin: 0;
+  .sidebar nav {
+    display: none;
   }
 
   .home main {
