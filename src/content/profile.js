@@ -33,12 +33,12 @@ export const projects = [
   {
     company: 'Datadog',
     name: 'Generative AI abuse defense',
-    text: 'Built a threat modeling program for abuse of generative AI products and centralized LLM abuse detection so that every product gained coverage automatically.',
+    text: 'Built a threat modeling program for abuse of generative AI products, and centralized LLM abuse detection so that it covers every product.',
   },
   {
     company: 'Datadog',
     name: 'Automated account compromise response',
-    text: 'Replaced manual response with AI-triaged enforcement, cutting the time to revoke compromised credentials from hours to minutes.',
+    text: 'Automated the response to compromised accounts, using AI to review cases. Compromised credentials are now revoked in minutes instead of hours.',
   },
   {
     company: 'AWS',
