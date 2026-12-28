@@ -1,0 +1,130 @@
+// All of the copy on the home page lives here.
+export const links = {
+  linkedin: 'https://www.linkedin.com/in/cmaxvoelker',
+  github: 'https://github.com/Chmavo',
+  resume:
+    'https://www.dropbox.com/scl/fi/gvq2ybgjfymmdau9xjlhq/Charles_Voelker_Resume.pdf?rlkey=3lc1yc8yewn7axju7ikzh3ab8&st=v82s1mpb&dl=0',
+  patent: 'https://patents.google.com/patent/US10826927B1/en',
+};
+
+export const person = {
+  name: 'Max Voelker',
+  role: 'Engineering leader in fraud, risk, and security',
+};
+
+export const intro = [
+  'I lead engineering and data science teams that protect companies and their customers from fraud, abuse, and financial crime.',
+  'I have more than eight years of management experience at Datadog, AWS, and Fidelity, and a hands-on background in data science. Based in the New York area.',
+];
+
+export const results = [
+  { figure: '$60M+', text: 'annual impact from fraud prevention at AWS' },
+  {
+    figure: '$20.8M',
+    text: 'in fraud losses prevented across AWS generative AI services',
+  },
+  { figure: '4 to 8', text: 'growth in my AWS team, with 3 promotions' },
+  { figure: '10+', text: 'production systems delivered at Fidelity' },
+];
+
+export const projects = [
+  {
+    company: 'AWS',
+    name: 'Fraud prevention platform',
+    text: 'Led the team and the multi-year strategy for machine learning systems that protect 300+ AWS services and process billions of events a day.',
+  },
+  {
+    company: 'AWS',
+    name: 'Generative AI fraud detection',
+    text: 'Led the cross-org initiative that let Bedrock, SageMaker, and Kiro scale safely to millions of customers.',
+  },
+  {
+    company: 'Fidelity',
+    name: 'Financial crimes detection',
+    text: 'Launched the company’s first machine learning models for financial crimes, working with compliance, legal, and risk management.',
+  },
+  {
+    company: 'Fidelity',
+    name: 'Enterprise risk management platform',
+    text: 'Led the platform for a $32B portfolio, cutting false positives and meeting regulatory requirements.',
+  },
+  {
+    company: 'Fidelity',
+    name: 'Data exfiltration detection',
+    text: 'Co-invented a patented system that uses anomaly detection to find signs of data leaving a company.',
+    link: { href: links.patent, label: 'US patent 10,826,927' },
+  },
+];
+
+export const approach = [
+  {
+    title: 'Direction',
+    text: 'At Datadog, I guide the technical direction and roadmap for Platform Trust & Safety, including agentic triage and defense. At AWS, I set the multi-year machine learning strategy for fraud prevention.',
+  },
+  {
+    title: 'Partners',
+    text: 'I partner with product and engineering teams across the company. At Fidelity, that extended to compliance, legal, and risk management.',
+  },
+  {
+    title: 'People',
+    text: 'I develop people into managers and senior technical leaders, based on their own goals.',
+  },
+];
+
+export const career = [
+  {
+    years: '2026 to present',
+    place: 'Datadog',
+    title: 'Security Engineering Manager, Platform Trust & Safety',
+    scope:
+      'Lead the engineering team responsible for fraud, account compromise, and platform abuse.',
+  },
+  {
+    years: '2023 to 2026',
+    place: 'Amazon Web Services',
+    title: 'Data Science Manager, Fraud Prevention',
+    scope: 'Led a distributed team of 8 covering 300+ AWS services.',
+  },
+  {
+    years: '2021 to 2023',
+    place: 'Amazon Web Services',
+    title: 'Data Scientist, Fraud Prevention',
+    scope:
+      'Built real-time detection that processed 1.3B+ events a day and reduced fraud 97%.',
+  },
+  {
+    years: '2018 to 2021',
+    place: 'Fidelity Investments',
+    title: 'Senior Manager, Data Science',
+    scope:
+      'Led a team of 4 in Enterprise Risk Management, including risk forecasting for a $32B margin book.',
+  },
+  {
+    years: '2016 to 2018',
+    place: 'Fidelity Investments',
+    title: 'Manager, Analytics & Insights',
+    scope:
+      'Led a cross-functional team of 4 and established the analytics program for Corporate Risk and Compliance.',
+  },
+];
+
+export const education = [
+  {
+    place: 'NYU Stern',
+    degree: 'MBA',
+    title: 'Business analytics, quantitative finance, and financial technology',
+  },
+  {
+    place: 'Northeastern University',
+    degree: 'BS',
+    title: 'Business administration, with information systems and marketing',
+  },
+];
+
+export const sections = [
+  { id: 'results', label: 'Results' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'leadership', label: 'Leadership' },
+  { id: 'career', label: 'Career' },
+  { id: 'education', label: 'Education' },
+];

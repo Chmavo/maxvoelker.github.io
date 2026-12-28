@@ -1,120 +1,104 @@
-import { Helmet } from 'react-helmet';
-import { useStaticQuery, graphql } from 'gatsby';
+import { graphql, useStaticQuery } from 'gatsby';
 import PropTypes from 'prop-types';
 import React from 'react';
+import { Helmet } from 'react-helmet';
 
-const SEO = ({ description, lang, meta, title, pathname }) => {
-  const { site, socialImage } = useStaticQuery(
-    graphql`
-      query {
-        site {
-          siteMetadata {
-            title
-            description
-            author
-            siteUrl
-            image
-            github
-            linkedin
-          }
-        }
-        socialImage: file(relativePath: { eq: "profile_max.jpg" }) {
-          childImageSharp {
-            gatsbyImageData(width: 1200, height: 630, layout: FIXED)
-            resize(width: 1200, height: 630) {
-              src
-            }
-          }
+const SEO = ({ description, title, pathname, noindex }) => {
+  const { site } = useStaticQuery(graphql`
+    query {
+      site {
+        siteMetadata {
+          title
+          name
+          description
+          siteUrl
+          jobTitle
+          employer
+          github
+          linkedin
         }
       }
-    `
-  );
+    }
+  `);
+  const meta = site.siteMetadata;
+  const pageTitle = title ? `${title} | ${meta.name}` : meta.title;
+  const pageDescription = description || meta.description;
+  const url = `${meta.siteUrl}${pathname || '/'}`;
+  const image = `${meta.siteUrl}/social.jpg`;
 
-  const metaDescription = description || site.siteMetadata.description;
-  const defaultTitle = site.siteMetadata?.title;
-  const finalTitle = title ? `${title} | ${defaultTitle}` : defaultTitle;
-  const canonicalUrl = `${site.siteMetadata.siteUrl}${pathname || ''}`;
+  const profile = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    url: `${meta.siteUrl}/`,
+    name: meta.title,
+    mainEntity: {
+      '@type': 'Person',
+      name: meta.name,
+      alternateName: ['Charles Voelker', 'Charles M. Voelker'],
+      description: meta.description,
+      url: `${meta.siteUrl}/`,
+      image: `${meta.siteUrl}/max-voelker.jpg`,
+      jobTitle: meta.jobTitle,
+      worksFor: { '@type': 'Organization', name: meta.employer },
+      alumniOf: [
+        {
+          '@type': 'CollegeOrUniversity',
+          name: 'New York University Stern School of Business',
+        },
+        { '@type': 'CollegeOrUniversity', name: 'Northeastern University' },
+      ],
+      knowsAbout: [
+        'Engineering management',
+        'Fraud prevention',
+        'Trust and safety',
+        'Security engineering',
+        'Risk management',
+        'Machine learning',
+        'Data science',
+        'Anomaly detection',
+      ],
+      sameAs: [meta.linkedin, meta.github],
+    },
+  };
 
   return (
-    <Helmet
-      htmlAttributes={{
-        lang,
-      }}
-      title={finalTitle}
-      meta={[
-        {
-          name: `description`,
-          content: metaDescription,
-        },
-        {
-          property: `og:title`,
-          content: finalTitle,
-        },
-        {
-          property: `og:description`,
-          content: metaDescription,
-        },
-        {
-          property: `og:type`,
-          content: `website`,
-        },
-        {
-          property: `og:url`,
-          content: canonicalUrl,
-        },
-        {
-          property: `og:image`,
-          content: `${site.siteMetadata.siteUrl}${socialImage?.childImageSharp?.resize?.src || '/favicon-32x32.png'}`,
-        },
-        {
-          property: `twitter:card`,
-          content: `summary`,
-        },
-        {
-          property: `twitter:creator`,
-          content: site.siteMetadata?.author || ``,
-        },
-        {
-          property: `twitter:title`,
-          content: finalTitle,
-        },
-        {
-          property: `twitter:description`,
-          content: metaDescription,
-        },
-      ].concat(meta)}
-    >
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Person",
-          "name": site.siteMetadata.author,
-          "url": canonicalUrl,
-          "image": `${site.siteMetadata.siteUrl}${socialImage?.childImageSharp?.resize?.src || '/favicon-32x32.png'}`,
-          "sameAs": [
-            site.siteMetadata.github,
-            site.siteMetadata.linkedin
-          ].filter(Boolean),
-          "description": metaDescription
-        })}
-      </script>
-      <link rel="canonical" href={canonicalUrl} />
+    <Helmet htmlAttributes={{ lang: 'en' }}>
+      <title>{pageTitle}</title>
+      <meta name="description" content={pageDescription} />
+      {noindex && <meta name="robots" content="noindex" />}
+      {!noindex && <link rel="canonical" href={url} />}
+      <meta
+        name="theme-color"
+        media="(prefers-color-scheme: light)"
+        content="#ffffff"
+      />
+      <meta
+        name="theme-color"
+        media="(prefers-color-scheme: dark)"
+        content="#0d0e11"
+      />
+      <meta property="og:type" content={title ? 'article' : 'profile'} />
+      <meta property="og:site_name" content={meta.name} />
+      <meta property="og:title" content={pageTitle} />
+      <meta property="og:description" content={pageDescription} />
+      <meta property="og:url" content={url} />
+      <meta property="og:image" content={image} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={meta.title} />
+      <meta name="twitter:card" content="summary_large_image" />
+      {!title && (
+        <script type="application/ld+json">{JSON.stringify(profile)}</script>
+      )}
     </Helmet>
   );
 };
 
-SEO.defaultProps = {
-  lang: `en`,
-  meta: [],
-  description: ``,
-};
-
 SEO.propTypes = {
   description: PropTypes.string,
-  lang: PropTypes.string,
-  meta: PropTypes.arrayOf(PropTypes.object),
-  title: PropTypes.string,
+  noindex: PropTypes.bool,
   pathname: PropTypes.string,
+  title: PropTypes.string,
 };
 
 export default SEO;

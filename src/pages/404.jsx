@@ -1,25 +1,19 @@
-import React from 'react';
 import { Link } from 'gatsby';
+import React from 'react';
 
 import Layout from '../components/layout';
 import SEO from '../components/seo';
 
-const classes = {
-  title: 'text-lg font-bold',
-  link: 'underline',
-};
-
 const NotFoundPage = ({ location }) => (
   <Layout>
-    <SEO title="Not found" pathname={location?.pathname} />
-    <h1 className={classes.title}>404: Not Found</h1>
-    <p>
-      You just hit a route that doesn't exist.{' '}
-      <Link className={classes.link} to="/">
-        Return to safety
-      </Link>
-      .
-    </p>
+    <SEO title="Page not found" pathname={location?.pathname} noindex />
+    <div className="article">
+      <h1>Page not found</h1>
+      <p>
+        Nothing is published at this address.{' '}
+        <Link to="/">Go to the home page</Link>.
+      </p>
+    </div>
   </Layout>
 );
 
