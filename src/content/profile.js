@@ -24,7 +24,7 @@ export const results = [
   },
   {
     figure: '300+',
-    text: 'AWS services covered by the fraud prevention strategy I set',
+    text: 'AWS services protected from fraud and abuse',
   },
   { figure: '10+', text: 'production systems delivered at Fidelity' },
 ];
@@ -86,7 +86,7 @@ export const career = [
     place: 'Amazon Web Services',
     title: 'Data Science Manager, Fraud Prevention',
     scope:
-      'Set the machine learning strategy for fraud prevention across 300+ AWS services. Led a distributed team and grew it from 4 to 8 people, with 3 promotions.',
+      'Led the distributed team responsible for fraud prevention across 300+ AWS services, and set its machine learning strategy. Grew the team from 4 to 8 people, with 3 promotions.',
   },
   {
     years: '2021 to 2023',
