@@ -1,0 +1,20 @@
+---
+const { items, ordered = false } = Astro.props;
+const List = ordered ? 'ol' : 'ul';
+---
+
+<List class="rows">
+  {items.map((item) => (
+    <li>
+      <span>{item.label}</span>
+      <div>
+        <h3>{item.heading}</h3>
+        {item.role && <p class="role">{item.role}</p>}
+        <p>
+          {item.text}
+          {item.link && <a href={item.link.href}>{item.link.label}</a>}
+        </p>
+      </div>
+    </li>
+  ))}
+</List>

@@ -127,3 +127,26 @@ export const sections = [
   { id: 'career', label: 'Career' },
   { id: 'education', label: 'Education' },
 ];
+
+// Used in search results, link previews, and structured data.
+export const seo = {
+  title: 'Max Voelker | Engineering Leader in Fraud, Risk, and Security',
+  description:
+    'Max Voelker is an engineering leader in fraud, risk, and security, based in the New York area. Machine learning and data science at Datadog, AWS, and Fidelity.',
+  jobTitle: 'Security Engineering Manager, Platform Trust & Safety',
+  employer: 'Datadog',
+  schools: [
+    'New York University Stern School of Business',
+    'Northeastern University',
+  ],
+  topics: [
+    'Engineering management',
+    'Fraud prevention',
+    'Trust and safety',
+    'Security engineering',
+    'Risk management',
+    'Machine learning',
+    'Data science',
+    'Anomaly detection',
+  ],
+};
