@@ -2,6 +2,7 @@
 export const links = {
   linkedin: 'https://www.linkedin.com/in/cmaxvoelker',
   github: 'https://github.com/Chmavo',
+  email: 'mailto:voelker.charles@gmail.com',
   resume: 'https://maxvoelker.com/Charles_Voelker_Resume.pdf',
   patent: 'https://patents.google.com/patent/US10826927B1/en',
 };
