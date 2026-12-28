@@ -31,6 +31,16 @@ export const results = [
 
 export const projects = [
   {
+    company: 'Datadog',
+    name: 'Generative AI abuse defense',
+    text: 'Built a threat modeling program for abuse of generative AI products and centralized LLM abuse detection so that every product gained coverage automatically.',
+  },
+  {
+    company: 'Datadog',
+    name: 'Automated account compromise response',
+    text: 'Replaced manual response with AI-triaged enforcement, cutting the time to revoke compromised credentials from hours to minutes.',
+  },
+  {
     company: 'AWS',
     name: 'Generative AI fraud detection',
     text: 'Led the cross-org initiative that let Bedrock, SageMaker, and Kiro scale safely to millions of customers, preventing $20.8M in fraud losses.',
@@ -45,11 +55,6 @@ export const projects = [
     name: 'Data exfiltration detection',
     text: 'Co-invented a patented system that uses anomaly detection to find signs of data leaving a company.',
     link: { href: links.patent, label: 'US patent 10,826,927' },
-  },
-  {
-    company: 'AWS',
-    name: 'Fraud review automation',
-    text: 'Built machine learning automation that eliminated 76% of manual review across 950K+ daily decisions and cut false positives by 85%.',
   },
   {
     company: 'Fidelity',
