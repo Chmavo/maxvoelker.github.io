@@ -13,7 +13,7 @@ export const person = {
 
 export const intro = [
   'I lead engineering and machine learning teams that protect companies and their customers from fraud, abuse, and financial crime.',
-  'I have more than eight years of management experience at Datadog, AWS, and Fidelity, and a hands-on background in machine learning. Based in the New York area.',
+  'I have led teams for more than eight years at Datadog, AWS, and Fidelity, from financial crimes in a regulated business to fraud on generative AI services. I have also built these systems myself and hold a patent in anomaly detection. Based in the New York area.',
 ];
 
 export const results = [
@@ -26,35 +26,35 @@ export const results = [
     figure: '300+',
     text: 'AWS services protected from fraud and abuse',
   },
-  { figure: '10+', text: 'production systems delivered at Fidelity' },
+  { figure: '1.3B+', text: 'events analyzed for fraud each day at AWS' },
 ];
 
 export const projects = [
+  {
+    company: 'AWS',
+    name: 'Generative AI fraud detection',
+    text: 'Led the cross-org initiative that let Bedrock, SageMaker, and Kiro scale safely to millions of customers, preventing $20.8M in fraud losses.',
+  },
   {
     company: 'AWS',
     name: 'Fraud prevention platform',
     text: 'Led the team and the multi-year strategy for machine learning systems that protect 300+ AWS services and process billions of events a day.',
   },
   {
+    company: 'Fidelity',
+    name: 'Data exfiltration detection',
+    text: 'Co-invented a patented system that uses anomaly detection to find signs of data leaving a company.',
+    link: { href: links.patent, label: 'US patent 10,826,927' },
+  },
+  {
     company: 'AWS',
-    name: 'Generative AI fraud detection',
-    text: 'Led the cross-org initiative that let Bedrock, SageMaker, and Kiro scale safely to millions of customers.',
+    name: 'Fraud review automation',
+    text: 'Built machine learning automation that eliminated 76% of manual review across 950K+ daily decisions and cut false positives by 85%.',
   },
   {
     company: 'Fidelity',
     name: 'Financial crimes detection',
     text: 'Launched the company’s first machine learning models for financial crimes, working with compliance, legal, and risk management.',
-  },
-  {
-    company: 'Fidelity',
-    name: 'Enterprise risk management platform',
-    text: 'Led the platform for a $32B portfolio, cutting false positives and meeting regulatory requirements.',
-  },
-  {
-    company: 'Fidelity',
-    name: 'Data exfiltration detection',
-    text: 'Co-invented a patented system that uses anomaly detection to find signs of data leaving a company.',
-    link: { href: links.patent, label: 'US patent 10,826,927' },
   },
 ];
 
@@ -65,7 +65,7 @@ export const approach = [
   },
   {
     title: 'Partners',
-    text: 'I partner with product and engineering teams across the company. At AWS, I presented strategy to senior leadership every month and handled fraud escalations from the CEO and Chairman. At Fidelity, I worked with compliance, legal, and risk management.',
+    text: 'At AWS, I handled fraud escalations from the CEO and Chairman and presented strategy to senior leadership every month. I partner with product and engineering teams across the company. At Fidelity, I worked with compliance, legal, and risk management.',
   },
   {
     title: 'People',
@@ -93,7 +93,7 @@ export const career = [
     place: 'Amazon Web Services',
     title: 'Data Scientist, Fraud Prevention',
     scope:
-      'Built real-time detection that processed 1.3B+ events a day and reduced fraud 97%.',
+      'Built real-time detection that processed 1.3B+ events a day to prevent fraud across AWS services.',
   },
   {
     years: '2018 to 2021',
