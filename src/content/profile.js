@@ -2,8 +2,7 @@
 export const links = {
   linkedin: 'https://www.linkedin.com/in/cmaxvoelker',
   github: 'https://github.com/Chmavo',
-  resume:
-    'https://www.dropbox.com/scl/fi/gvq2ybgjfymmdau9xjlhq/Charles_Voelker_Resume.pdf?rlkey=3lc1yc8yewn7axju7ikzh3ab8&st=v82s1mpb&dl=0',
+  resume: 'https://maxvoelker.com/Charles_Voelker_Resume.pdf',
   patent: 'https://patents.google.com/patent/US10826927B1/en',
 };
 
@@ -63,11 +62,11 @@ export const approach = [
   },
   {
     title: 'Partners',
-    text: 'I partner with product and engineering teams across the company. At Fidelity, that extended to compliance, legal, and risk management.',
+    text: 'I partner with product and engineering teams across the company. At AWS, I presented strategy to senior leadership every month and handled fraud escalations from the CEO and Chairman. At Fidelity, I worked with compliance, legal, and risk management.',
   },
   {
     title: 'People',
-    text: 'I develop people into managers and senior technical leaders, based on their own goals.',
+    text: 'I built Fidelity’s first risk data science team and doubled my team at AWS. I develop people into managers and senior technical leaders, based on their own goals.',
   },
 ];
 
@@ -102,9 +101,9 @@ export const career = [
   {
     years: '2016 to 2018',
     place: 'Fidelity Investments',
-    title: 'Manager, Analytics & Insights',
+    title: 'Manager, Data Science',
     scope:
-      'Led a cross-functional team of 4 and established the analytics program for Corporate Risk and Compliance.',
+      'Built Fidelity’s first risk data science team by recruiting 4 scientists.',
   },
 ];
 
