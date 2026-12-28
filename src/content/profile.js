@@ -12,8 +12,8 @@ export const person = {
 };
 
 export const intro = [
-  'I lead engineering and data science teams that protect companies and their customers from fraud, abuse, and financial crime.',
-  'I have more than eight years of management experience at Datadog, AWS, and Fidelity, and a hands-on background in data science. Based in the New York area.',
+  'I lead engineering and machine learning teams that protect companies and their customers from fraud, abuse, and financial crime.',
+  'I have more than eight years of management experience at Datadog, AWS, and Fidelity, and a hands-on background in machine learning. Based in the New York area.',
 ];
 
 export const results = [
