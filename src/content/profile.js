@@ -13,7 +13,7 @@ export const person = {
 
 export const intro = [
   'I lead engineering and machine learning teams that protect companies and their customers from fraud, abuse, and financial crime.',
-  'I have led teams for seven years at Datadog, AWS, and Fidelity, from financial crimes in a regulated business to fraud on generative AI services. I have also built these systems myself and hold a patent in anomaly detection. Based in the New York area.',
+  'I have led teams for seven years at Datadog, AWS, and Fidelity, from financial crimes in a regulated business to fraud and abuse on cloud platforms. I have also built these systems myself and hold a patent in anomaly detection. Based in the New York area.',
 ];
 
 export const results = [
@@ -32,13 +32,18 @@ export const results = [
 export const projects = [
   {
     company: 'Datadog',
-    name: 'Generative AI abuse defense',
-    text: 'Built a threat modeling program for abuse of generative AI products, and centralized LLM abuse detection so that it covers every product.',
+    name: 'Platform trust and safety',
+    text: 'Lead the strategy and roadmap for preventing fraud, abuse, and account compromise across Datadog’s observability and security products.',
   },
   {
     company: 'Datadog',
     name: 'Automated account compromise response',
     text: 'Automated the response to compromised accounts, using AI to review cases. Compromised credentials are now revoked in minutes instead of hours.',
+  },
+  {
+    company: 'Datadog',
+    name: 'Generative AI abuse defense',
+    text: 'Built a threat modeling program for abuse of generative AI products, and centralized LLM abuse detection so that it covers every product.',
   },
   {
     company: 'AWS',
@@ -84,7 +89,7 @@ export const career = [
     place: 'Datadog',
     title: 'Security Engineering Manager, Platform Trust & Safety',
     scope:
-      'Lead engineering teams, including a software engineering lead with direct reports, responsible for fraud, account compromise, and platform abuse.',
+      'Lead engineering teams, including a software engineering lead with direct reports, responsible for preventing fraud, abuse, and account compromise across all of Datadog’s products.',
   },
   {
     years: '2023 to 2026',
