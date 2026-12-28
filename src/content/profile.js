@@ -22,7 +22,10 @@ export const results = [
     figure: '$20.8M',
     text: 'in fraud losses prevented across AWS generative AI services',
   },
-  { figure: '300+', text: 'AWS services covered by my fraud prevention team' },
+  {
+    figure: '300+',
+    text: 'AWS services covered by the fraud prevention strategy I set',
+  },
   { figure: '10+', text: 'production systems delivered at Fidelity' },
 ];
 
@@ -66,7 +69,7 @@ export const approach = [
   },
   {
     title: 'People',
-    text: 'I built Fidelity’s first risk data science team and doubled my team at AWS. I coach people toward management or senior technical roles, based on their own goals.',
+    text: 'I built Fidelity’s first risk data science team and doubled the size of the team I led at AWS. I coach people toward management or senior technical roles, based on their own goals.',
   },
 ];
 
@@ -83,7 +86,7 @@ export const career = [
     place: 'Amazon Web Services',
     title: 'Data Science Manager, Fraud Prevention',
     scope:
-      'Led a distributed team covering 300+ AWS services. Grew it from 4 to 8 people, with 3 promotions.',
+      'Set the machine learning strategy for fraud prevention across 300+ AWS services. Led a distributed team and grew it from 4 to 8 people, with 3 promotions.',
   },
   {
     years: '2021 to 2023',
