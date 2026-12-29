@@ -23,8 +23,8 @@ export const results = [
     text: 'in fraud losses prevented across AWS generative AI services',
   },
   {
-    figure: '300+',
-    text: 'AWS services protected from fraud and abuse',
+    figure: '5x+',
+    text: 'faster revocation of compromised credentials at Datadog',
   },
   { figure: '1.3B+', text: 'events analyzed for fraud each day at AWS' },
 ];
